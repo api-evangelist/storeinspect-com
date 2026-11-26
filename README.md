@@ -1,4 +1,4 @@
-# storeinspect-com
+# StoreInspect
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-storeinspect-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://storeinspect.com/
+StoreInspect provides B2B Shopify store intelligence, offering agencies, e‑commerce operators, and researchers detailed insights into Shopify stores. It surfaces data on store traffic, installed apps, themes, and verified contacts, enabling prospecting, market analysis, and strategic decision‑making.
+
+**Areas:** Company · B2B · Shopify · Store Intelligence · Data Analytics
+
+## StoreInspect on APIs.io
+
+Everything profiled for StoreInspect is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/storeinspect-com/](https://apis.io/providers/storeinspect-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [StoreInspect API](https://apis.io/apis/storeinspect-com/storeinspect-api/) — Database-backed Shopify store and contact intelligence API.
+- [StoreInspect Billing API](https://apis.io/apis/storeinspect-com/storeinspect-com-billing-api/) — Read subscription state and create short-lived Stripe-hosted subscription or management links.
+- [StoreInspect Contacts API](https://apis.io/apis/storeinspect-com/storeinspect-com-contacts-api/) — Contact preview search and credit-based contact reveal workflows.
+- [StoreInspect Stores API](https://apis.io/apis/storeinspect-com/storeinspect-com-stores-api/) — Store lookup, store search, and batch domain enrichment for Shopify accounts.
+- [StoreInspect Taxonomy API](https://apis.io/apis/storeinspect-com/storeinspect-com-taxonomy-api/) — Filter values, labels, and metadata used by store and contact search requests.
+- [StoreInspect Usage API](https://apis.io/apis/storeinspect-com/storeinspect-com-usage-api/) — API access state, request quotas, search-row quota, and shared contact-credit usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [StoreInspect Agentic Access](https://apis.io/agentic-access/storeinspect-com/storeinspect-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Storeinspect Com Context](https://apis.io/jsonld/storeinspect-com/storeinspect-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StoreInspect API Rules](https://apis.io/rules/storeinspect-com/storeinspect-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StoreInspect Authentication](https://apis.io/security/storeinspect-com/storeinspect-com-authentication/)
+- [StoreInspect Domain Security](https://apis.io/security/storeinspect-com/storeinspect-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StoreInspect Plans Pricing](https://apis.io/plans/storeinspect-com/storeinspect-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [StoreInspect Rate Limits](https://apis.io/rate-limits/storeinspect-com/storeinspect-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://storeinspect.com/)
+- [Documentation](https://storeinspect.com/docs/help/overview)
+- [Getting started](https://storeinspect.com/docs/help/getting-started)
+- [API reference](https://storeinspect.com/api)
+- [Pricing](https://storeinspect.com/pricing)
+- [Support](https://storeinspect.com/apps/category/support)
+- [Blog](https://storeinspect.com/blog)
+- [Terms of service](https://storeinspect.com/terms)
+- [Privacy policy](https://storeinspect.com/privacy)
+- [GitHub](https://github.com/StoreInspect)
+
+## API Evangelist rating
+
+**Kin Score 58.7** — strong · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 54.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 44.8 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 57.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/storeinspect-com/](https://apis.io/providers/storeinspect-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StoreInspect: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/storeinspect-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
